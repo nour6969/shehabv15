@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@layer base {
+  @media (pointer: fine) {
+    * {
+      cursor: none;
+    }
+  }
+}
